@@ -1,0 +1,10 @@
+Transportation type_id,Transportation type_name
+1,Flight
+2,Train
+3,Plane
+4,Bus
+5,Car rental
+6,Subway
+8,Car
+9,Ferry
+10,Airplane
